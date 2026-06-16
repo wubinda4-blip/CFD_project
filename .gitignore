@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+
+# 测试 / 缓存
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 虚拟环境 / IDE
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.swp
+
+# 操作系统
+.DS_Store
+Thumbs.db
